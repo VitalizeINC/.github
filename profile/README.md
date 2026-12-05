@@ -1,21 +1,21 @@
-<a href="https://vitalize.dev"><img src="assets/hero.png" width="100%" alt="Vitalize — Where could AI actually save your team time? AI-applied software and Forward Deployed Engineers for small businesses." /></a>
+<a href="https://vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/hero.png" width="100%" alt="Vitalize — Where could AI actually save your team time? AI-applied software and Forward Deployed Engineers for small businesses." /></a>
 
-<img src="assets/stats.png" width="100%" alt="50+ projects delivered, 23 case studies, 33 things we build, 11 free tools for businesses" />
+<img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/stats.png" width="100%" alt="50+ projects delivered, 23 case studies, 33 things we build, 11 free tools for businesses" />
 
-<a href="https://vitalize.dev"><img src="assets/services.png" width="100%" alt="Services: Custom Software, Workflow Automation and AI, Software Advisory, Forward Deployed Engineers" /></a>
+<a href="https://vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/services.png" width="100%" alt="Services: Custom Software, Workflow Automation and AI, Software Advisory, Forward Deployed Engineers" /></a>
 
-<a href="https://vitalize.dev"><img src="assets/build.png" width="100%" alt="What we build: company websites, online stores, mobile apps, startup apps, AI-applied software, AI assistants and agents, AI-applied data gathering, internal tools, Forward Deployed Engineers" /></a>
+<a href="https://vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/build.png" width="100%" alt="What we build: company websites, online stores, mobile apps, startup apps, AI-applied software, AI assistants and agents, AI-applied data gathering, internal tools, Forward Deployed Engineers" /></a>
 
-<img src="assets/process.png" width="100%" alt="How it works: find the right task, build what fits, train the people, improve it" />
+<img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/process.png" width="100%" alt="How it works: find the right task, build what fits, train the people, improve it" />
 
-<a href="https://vitalize.dev/industries"><img src="assets/industries.png" width="100%" alt="Industries we work in" /></a>
+<a href="https://vitalize.dev/industries"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/industries.png" width="100%" alt="Industries we work in" /></a>
 
 <h3 align="center">Products we build and run</h3>
 
 <p align="center">
-<a href="https://dealmeal.co"><img src="assets/p-dealmeal.png" width="32%" alt="DealMeal — what to eat near me, at the best price" /></a>
-<a href="https://nam.ac"><img src="assets/p-namac.png" width="32%" alt="nam.ac — know your delivery market, dish by dish" /></a>
-<a href="https://vitalize.dev/work/salesman-inventory"><img src="assets/p-salesman.png" width="32%" alt="Salesman Inventory — list every car on Facebook" /></a>
+<a href="https://dealmeal.co"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/p-dealmeal.png" width="32%" alt="DealMeal — what to eat near me, at the best price" /></a>
+<a href="https://nam.ac"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/p-namac.png" width="32%" alt="nam.ac — know your delivery market, dish by dish" /></a>
+<a href="https://vitalize.dev/work/salesman-inventory"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/p-salesman.png" width="32%" alt="Salesman Inventory — list every car on Facebook" /></a>
 </p>
 
 <p align="center"><sub>In development: <b>Rhymo</b>, a rhyme and lyric-writing app · <b>Yoo</b>, a multiplayer life-sim game for phones</sub></p>
@@ -23,26 +23,26 @@
 <h3 align="center">Free tools for your business</h3>
 
 <p align="center">
-<a href="https://inqoute.vitalize.dev"><img src="assets/t-quote.png" width="32%" alt="Instant Quote" /></a>
-<a href="https://jobsta.vitalize.dev"><img src="assets/t-jobs.png" width="32%" alt="Job Status" /></a>
-<a href="https://picco.vitalize.dev"><img src="assets/t-pick.png" width="32%" alt="Pick Together" /></a>
-<a href="https://signoff.vitalize.dev"><img src="assets/t-sign.png" width="32%" alt="Sign Off" /></a>
-<a href="https://q.vitalize.dev"><img src="assets/t-line.png" width="32%" alt="Line" /></a>
-<a href="https://zing.vitalize.dev"><img src="assets/t-remind.png" width="32%" alt="Remind" /></a>
-<a href="https://newswebber.vitalize.dev"><img src="assets/t-news.png" width="32%" alt="QR Newsletter" /></a>
-<a href="https://go.vitalize.dev"><img src="assets/t-order.png" width="32%" alt="Group Order" /></a>
-<a href="https://beautify.vitalize.dev"><img src="assets/t-find.png" width="32%" alt="Find It" /></a>
-<a href="https://ss2c.vitalize.dev"><img src="assets/t-cal.png" width="32%" alt="Screenshot to Calendar" /></a>
-<a href="https://hangotize.vitalize.dev"><img src="assets/t-plan.png" width="32%" alt="Group Plan" /></a>
-<a href="https://vitalize.dev/free-tools"><img src="assets/t-more.png" width="32%" alt="More free tools on the way" /></a>
+<a href="https://inqoute.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/t-quote.png" width="32%" alt="Instant Quote" /></a>
+<a href="https://jobsta.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/t-jobs.png" width="32%" alt="Job Status" /></a>
+<a href="https://picco.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/t-pick.png" width="32%" alt="Pick Together" /></a>
+<a href="https://signoff.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/t-sign.png" width="32%" alt="Sign Off" /></a>
+<a href="https://q.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/t-line.png" width="32%" alt="Line" /></a>
+<a href="https://zing.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/t-remind.png" width="32%" alt="Remind" /></a>
+<a href="https://newswebber.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/t-news.png" width="32%" alt="QR Newsletter" /></a>
+<a href="https://go.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/t-order.png" width="32%" alt="Group Order" /></a>
+<a href="https://beautify.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/t-find.png" width="32%" alt="Find It" /></a>
+<a href="https://ss2c.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/t-cal.png" width="32%" alt="Screenshot to Calendar" /></a>
+<a href="https://hangotize.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/t-plan.png" width="32%" alt="Group Plan" /></a>
+<a href="https://vitalize.dev/free-tools"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/t-more.png" width="32%" alt="More free tools on the way" /></a>
 </p>
 
 <h3 align="center">The team</h3>
 
 <p align="center">
-<a href="https://arian.vitalize.dev"><img src="assets/m-arian.png" width="32%" alt="Arian Amini, CEO" /></a>
-<a href="https://parsa.vitalize.dev"><img src="assets/m-parsa.png" width="32%" alt="Parsa Shariat, CTO and Forward Deployed Engineer" /></a>
-<a href="https://hebi.vitalize.dev"><img src="assets/m-hebi.png" width="32%" alt="Hebi, Frontend, Mobile and UI/UX" /></a>
+<a href="https://arian.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/m-arian.png" width="32%" alt="Arian Amini, CEO" /></a>
+<a href="https://parsa.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/m-parsa.png" width="32%" alt="Parsa Shariat, CTO and Forward Deployed Engineer" /></a>
+<a href="https://hebi.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/m-hebi.png" width="32%" alt="Hebi, Frontend, Mobile and UI/UX" /></a>
 </p>
 
 <details>
@@ -79,6 +79,6 @@
 
 </details>
 
-<a href="https://vitalize.dev"><img src="assets/cta.png" width="100%" alt="Tell us what slows you down. Get your estimate in 5 minutes. admin@vitalize.dev · 571-244-8673 · Northern Virginia, USA" /></a>
+<a href="https://vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/cta.png" width="100%" alt="Tell us what slows you down. Get your estimate in 5 minutes. admin@vitalize.dev · 571-244-8673 · Northern Virginia, USA" /></a>
 
 <p align="center"><sub>Most of our repositories are private because they hold client and product code. Ask us for a demo or a case study.<br>© Vitalize LLC · Northern Virginia, USA</sub></p>
