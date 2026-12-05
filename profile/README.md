@@ -40,9 +40,9 @@
 <h3 align="center">The team</h3>
 
 <p align="center">
-<a href="https://arian.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/m-arian.png" width="32%" alt="Arian Amini, CEO" /></a>
-<a href="https://parsa.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/m-parsa.png" width="32%" alt="Parsa Shariat, CTO and Forward Deployed Engineer" /></a>
-<a href="https://hebi.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/m-hebi.png" width="32%" alt="Hebi, Frontend, Mobile and UI/UX" /></a>
+<a href="https://arian.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/team-arian.png" width="32%" alt="Arian, Founder and CEO" /></a>
+<a href="https://parsa.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/team-parsa.png" width="32%" alt="Parsa, Senior full-stack developer" /></a>
+<a href="https://hebi.vitalize.dev"><img src="https://raw.githubusercontent.com/VitalizeINC/.github/main/profile/assets/team-hebi.png" width="32%" alt="Hebi, UI/UX Designer and Frontend Lead" /></a>
 </p>
 
 <details>
